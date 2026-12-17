@@ -1,0 +1,1589 @@
+[
+{
+"name": "BarRoom_Light_0",
+"type": "POINT",
+"x": 2.15,
+"y": 6.15,
+"z": 2.55,
+"day": {
+"energy": 70.0,
+"color": [
+1.0,
+0.85,
+0.65
+]
+},
+"evening": {
+"energy": 70.0,
+"color": [
+1.0,
+0.85,
+0.65
+]
+}
+},
+{
+"name": "BarRoom_Light_1",
+"type": "POINT",
+"x": 2.15,
+"y": 7.05,
+"z": 2.55,
+"day": {
+"energy": 70.0,
+"color": [
+1.0,
+0.85,
+0.65
+]
+},
+"evening": {
+"energy": 70.0,
+"color": [
+1.0,
+0.85,
+0.65
+]
+}
+},
+{
+"name": "Banquette_LEDLight",
+"type": "AREA",
+"x": 10.9,
+"y": 4.44,
+"z": 0.06,
+"day": {
+"energy": 3.15,
+"color": [
+1.0,
+0.7,
+0.4
+]
+},
+"evening": {
+"energy": 4.44,
+"color": [
+1.0,
+0.7,
+0.4
+]
+}
+},
+{
+"name": "Sun_Overcast",
+"type": "SUN",
+"x": 0.0,
+"y": 0.0,
+"z": 0.0,
+"day": {
+"energy": 2.5,
+"color": [
+1.0,
+0.87,
+0.72
+]
+},
+"evening": {
+"energy": 0.04,
+"color": [
+1.0,
+0.425,
+0.163
+]
+}
+},
+{
+"name": "Cashier light",
+"type": "AREA",
+"x": 4.42,
+"y": 5.55,
+"z": 2.07,
+"day": {
+"energy": 9.0,
+"color": [
+1.0,
+0.77,
+0.53
+]
+},
+"evening": {
+"energy": 9.0,
+"color": [
+1.0,
+0.77,
+0.53
+]
+}
+},
+{
+"name": "Hallway",
+"type": "AREA",
+"x": 16.37,
+"y": 5.75,
+"z": 2.14,
+"day": {
+"energy": 5.0,
+"color": [
+1.0,
+0.77,
+0.53
+]
+},
+"evening": {
+"energy": 5.0,
+"color": [
+1.0,
+0.77,
+0.53
+]
+}
+},
+{
+"name": "Dining pool",
+"type": "AREA",
+"x": 7.82,
+"y": 1.05,
+"z": 2.439,
+"day": {
+"energy": 28.35,
+"color": [
+1.0,
+0.87,
+0.69
+]
+},
+"evening": {
+"energy": 39.96,
+"color": [
+1.0,
+0.87,
+0.69
+]
+}
+},
+{
+"name": "Dining pool.001",
+"type": "AREA",
+"x": 10.05,
+"y": 1.05,
+"z": 2.439,
+"day": {
+"energy": 28.35,
+"color": [
+1.0,
+0.87,
+0.69
+]
+},
+"evening": {
+"energy": 39.96,
+"color": [
+1.0,
+0.87,
+0.69
+]
+}
+},
+{
+"name": "Dining pool.002",
+"type": "AREA",
+"x": 13.88,
+"y": 1.05,
+"z": 2.439,
+"day": {
+"energy": 28.35,
+"color": [
+1.0,
+0.87,
+0.69
+]
+},
+"evening": {
+"energy": 39.96,
+"color": [
+1.0,
+0.87,
+0.69
+]
+}
+},
+{
+"name": "Dining pool.003",
+"type": "AREA",
+"x": 15.87,
+"y": 1.05,
+"z": 2.439,
+"day": {
+"energy": 28.35,
+"color": [
+1.0,
+0.87,
+0.69
+]
+},
+"evening": {
+"energy": 39.96,
+"color": [
+1.0,
+0.87,
+0.69
+]
+}
+},
+{
+"name": "Dining pool.004",
+"type": "AREA",
+"x": 1.22,
+"y": 1.05,
+"z": 2.439,
+"day": {
+"energy": 28.35,
+"color": [
+1.0,
+0.87,
+0.69
+]
+},
+"evening": {
+"energy": 39.96,
+"color": [
+1.0,
+0.87,
+0.69
+]
+}
+},
+{
+"name": "Dining pool.005",
+"type": "AREA",
+"x": 4.7,
+"y": 1.05,
+"z": 2.439,
+"day": {
+"energy": 28.35,
+"color": [
+1.0,
+0.87,
+0.69
+]
+},
+"evening": {
+"energy": 39.96,
+"color": [
+1.0,
+0.87,
+0.69
+]
+}
+},
+{
+"name": "Dining pool.006",
+"type": "AREA",
+"x": 1.32,
+"y": 4.15,
+"z": 2.439,
+"day": {
+"energy": 28.35,
+"color": [
+1.0,
+0.87,
+0.69
+]
+},
+"evening": {
+"energy": 39.96,
+"color": [
+1.0,
+0.87,
+0.69
+]
+}
+},
+{
+"name": "Dining pool.007",
+"type": "AREA",
+"x": 2.85,
+"y": 4.15,
+"z": 2.439,
+"day": {
+"energy": 28.35,
+"color": [
+1.0,
+0.87,
+0.69
+]
+},
+"evening": {
+"energy": 39.96,
+"color": [
+1.0,
+0.87,
+0.69
+]
+}
+},
+{
+"name": "Dining pool.008",
+"type": "AREA",
+"x": 4.5,
+"y": 4.15,
+"z": 2.439,
+"day": {
+"energy": 28.35,
+"color": [
+1.0,
+0.87,
+0.69
+]
+},
+"evening": {
+"energy": 39.96,
+"color": [
+1.0,
+0.87,
+0.69
+]
+}
+},
+{
+"name": "Dining pool.009",
+"type": "AREA",
+"x": 9.6,
+"y": 4.15,
+"z": 2.439,
+"day": {
+"energy": 28.35,
+"color": [
+1.0,
+0.87,
+0.69
+]
+},
+"evening": {
+"energy": 39.96,
+"color": [
+1.0,
+0.87,
+0.69
+]
+}
+},
+{
+"name": "Dining pool.010",
+"type": "AREA",
+"x": 10.9,
+"y": 4.15,
+"z": 2.439,
+"day": {
+"energy": 28.35,
+"color": [
+1.0,
+0.87,
+0.69
+]
+},
+"evening": {
+"energy": 39.96,
+"color": [
+1.0,
+0.87,
+0.69
+]
+}
+},
+{
+"name": "Dining pool.011",
+"type": "AREA",
+"x": 12.2,
+"y": 4.15,
+"z": 2.439,
+"day": {
+"energy": 28.35,
+"color": [
+1.0,
+0.87,
+0.69
+]
+},
+"evening": {
+"energy": 39.96,
+"color": [
+1.0,
+0.87,
+0.69
+]
+}
+},
+{
+"name": "Dining pool.012",
+"type": "AREA",
+"x": 14.36,
+"y": 4.15,
+"z": 2.439,
+"day": {
+"energy": 28.35,
+"color": [
+1.0,
+0.87,
+0.69
+]
+},
+"evening": {
+"energy": 39.96,
+"color": [
+1.0,
+0.87,
+0.69
+]
+}
+},
+{
+"name": "Reflected glow",
+"type": "AREA",
+"x": 13.336,
+"y": 4.926,
+"z": 1.775,
+"day": {
+"energy": 4.2,
+"color": [
+1.0,
+0.55,
+0.18
+]
+},
+"evening": {
+"energy": 5.92,
+"color": [
+1.0,
+0.55,
+0.18
+]
+}
+},
+{
+"name": "Reflected glow.001",
+"type": "AREA",
+"x": 15.49,
+"y": 4.926,
+"z": 1.775,
+"day": {
+"energy": 4.2,
+"color": [
+1.0,
+0.55,
+0.18
+]
+},
+"evening": {
+"energy": 5.92,
+"color": [
+1.0,
+0.55,
+0.18
+]
+}
+},
+{
+"name": "Reflected glow.002",
+"type": "AREA",
+"x": 5.25,
+"y": 4.926,
+"z": 1.775,
+"day": {
+"energy": 4.2,
+"color": [
+1.0,
+0.55,
+0.18
+]
+},
+"evening": {
+"energy": 5.92,
+"color": [
+1.0,
+0.55,
+0.18
+]
+}
+},
+{
+"name": "Reflected glow.003",
+"type": "AREA",
+"x": 3.717,
+"y": 4.926,
+"z": 1.775,
+"day": {
+"energy": 4.2,
+"color": [
+1.0,
+0.55,
+0.18
+]
+},
+"evening": {
+"energy": 5.92,
+"color": [
+1.0,
+0.55,
+0.18
+]
+}
+},
+{
+"name": "Reflected glow.004",
+"type": "AREA",
+"x": 7.418,
+"y": 0.074,
+"z": 1.725,
+"day": {
+"energy": 4.2,
+"color": [
+1.0,
+0.55,
+0.18
+]
+},
+"evening": {
+"energy": 5.92,
+"color": [
+1.0,
+0.55,
+0.18
+]
+}
+},
+{
+"name": "Reflected glow.005",
+"type": "AREA",
+"x": 10.903,
+"y": 0.074,
+"z": 1.725,
+"day": {
+"energy": 4.2,
+"color": [
+1.0,
+0.55,
+0.18
+]
+},
+"evening": {
+"energy": 5.92,
+"color": [
+1.0,
+0.55,
+0.18
+]
+}
+},
+{
+"name": "Reflected glow.006",
+"type": "AREA",
+"x": 16.36,
+"y": 0.074,
+"z": 1.725,
+"day": {
+"energy": 4.2,
+"color": [
+1.0,
+0.55,
+0.18
+]
+},
+"evening": {
+"energy": 5.92,
+"color": [
+1.0,
+0.55,
+0.18
+]
+}
+},
+{
+"name": "Bounce",
+"type": "AREA",
+"x": 2.0,
+"y": 2.68,
+"z": 2.413,
+"day": {
+"energy": 27.0,
+"color": [
+0.89,
+0.94,
+1.0
+]
+},
+"evening": {
+"energy": 11.34,
+"color": [
+0.89,
+0.94,
+1.0
+]
+}
+},
+{
+"name": "Bounce.001",
+"type": "AREA",
+"x": 5.25,
+"y": 2.68,
+"z": 2.413,
+"day": {
+"energy": 27.0,
+"color": [
+0.89,
+0.94,
+1.0
+]
+},
+"evening": {
+"energy": 11.34,
+"color": [
+0.89,
+0.94,
+1.0
+]
+}
+},
+{
+"name": "Bounce.002",
+"type": "AREA",
+"x": 8.35,
+"y": 2.68,
+"z": 2.413,
+"day": {
+"energy": 27.0,
+"color": [
+0.89,
+0.94,
+1.0
+]
+},
+"evening": {
+"energy": 11.34,
+"color": [
+0.89,
+0.94,
+1.0
+]
+}
+},
+{
+"name": "Bounce.003",
+"type": "AREA",
+"x": 11.8,
+"y": 2.68,
+"z": 2.413,
+"day": {
+"energy": 27.0,
+"color": [
+0.89,
+0.94,
+1.0
+]
+},
+"evening": {
+"energy": 11.34,
+"color": [
+0.89,
+0.94,
+1.0
+]
+}
+},
+{
+"name": "Bounce.004",
+"type": "AREA",
+"x": 15.3,
+"y": 2.68,
+"z": 2.413,
+"day": {
+"energy": 27.0,
+"color": [
+0.89,
+0.94,
+1.0
+]
+},
+"evening": {
+"energy": 11.34,
+"color": [
+0.89,
+0.94,
+1.0
+]
+}
+},
+{
+"name": "Gallery",
+"type": "AREA",
+"x": 8.98,
+"y": 1.24,
+"z": 2.51,
+"day": {
+"energy": 25.2,
+"color": [
+1.0,
+0.83,
+0.68
+]
+},
+"evening": {
+"energy": 35.52,
+"color": [
+1.0,
+0.83,
+0.68
+]
+}
+},
+{
+"name": "Gallery.001",
+"type": "AREA",
+"x": 14.68,
+"y": 1.24,
+"z": 2.51,
+"day": {
+"energy": 25.2,
+"color": [
+1.0,
+0.83,
+0.68
+]
+},
+"evening": {
+"energy": 35.52,
+"color": [
+1.0,
+0.83,
+0.68
+]
+}
+},
+{
+"name": "Lion Rock",
+"type": "AREA",
+"x": 16.05,
+"y": 2.5,
+"z": 2.53,
+"day": {
+"energy": 33.6,
+"color": [
+1.0,
+0.87,
+0.72
+]
+},
+"evening": {
+"energy": 47.36,
+"color": [
+1.0,
+0.87,
+0.72
+]
+}
+},
+{
+"name": "Ama Dablam",
+"type": "AREA",
+"x": 10.9,
+"y": 3.98,
+"z": 2.58,
+"day": {
+"energy": 27.3,
+"color": [
+0.95,
+0.94,
+1.0
+]
+},
+"evening": {
+"energy": 38.48,
+"color": [
+0.95,
+0.94,
+1.0
+]
+}
+},
+{
+"name": "Identity",
+"type": "AREA",
+"x": 1.0,
+"y": 2.52,
+"z": 2.42,
+"day": {
+"energy": 31.0,
+"color": [
+1.0,
+0.77,
+0.53
+]
+},
+"evening": {
+"energy": 31.0,
+"color": [
+1.0,
+0.77,
+0.53
+]
+}
+},
+{
+"name": "Island",
+"type": "AREA",
+"x": 15.55,
+"y": 3.72,
+"z": 2.54,
+"day": {
+"energy": 23.0,
+"color": [
+1.0,
+0.77,
+0.53
+]
+},
+"evening": {
+"energy": 23.0,
+"color": [
+1.0,
+0.77,
+0.53
+]
+}
+},
+{
+"name": "Service",
+"type": "AREA",
+"x": 7.1,
+"y": 5.7,
+"z": 2.61,
+"day": {
+"energy": 24.0,
+"color": [
+1.0,
+0.77,
+0.53
+]
+},
+"evening": {
+"energy": 24.0,
+"color": [
+1.0,
+0.77,
+0.53
+]
+}
+},
+{
+"name": "Wall wash",
+"type": "AREA",
+"x": 0.757,
+"y": -0.53,
+"z": 1.82,
+"day": {
+"energy": 5.95,
+"color": [
+1.0,
+0.77,
+0.53
+]
+},
+"evening": {
+"energy": 10.5,
+"color": [
+1.0,
+0.77,
+0.53
+]
+}
+},
+{
+"name": "Wall wash.001",
+"type": "AREA",
+"x": 4.125,
+"y": -0.53,
+"z": 1.82,
+"day": {
+"energy": 5.95,
+"color": [
+1.0,
+0.77,
+0.53
+]
+},
+"evening": {
+"energy": 10.5,
+"color": [
+1.0,
+0.77,
+0.53
+]
+}
+},
+{
+"name": "Wall wash.002",
+"type": "AREA",
+"x": 7.16,
+"y": -0.53,
+"z": 1.82,
+"day": {
+"energy": 5.95,
+"color": [
+1.0,
+0.77,
+0.53
+]
+},
+"evening": {
+"energy": 10.5,
+"color": [
+1.0,
+0.77,
+0.53
+]
+}
+},
+{
+"name": "Wall wash.003",
+"type": "AREA",
+"x": 10.76,
+"y": -0.53,
+"z": 1.82,
+"day": {
+"energy": 5.95,
+"color": [
+1.0,
+0.77,
+0.53
+]
+},
+"evening": {
+"energy": 10.5,
+"color": [
+1.0,
+0.77,
+0.53
+]
+}
+},
+{
+"name": "Table light",
+"type": "AREA",
+"x": 0.862,
+"y": -3.32,
+"z": 2.449,
+"day": {
+"energy": 22.1,
+"color": [
+1.0,
+0.77,
+0.53
+]
+},
+"evening": {
+"energy": 39.0,
+"color": [
+1.0,
+0.77,
+0.53
+]
+}
+},
+{
+"name": "Table light.001",
+"type": "AREA",
+"x": 2.63,
+"y": -3.32,
+"z": 2.449,
+"day": {
+"energy": 22.1,
+"color": [
+1.0,
+0.77,
+0.53
+]
+},
+"evening": {
+"energy": 39.0,
+"color": [
+1.0,
+0.77,
+0.53
+]
+}
+},
+{
+"name": "Table light.002",
+"type": "AREA",
+"x": 4.42,
+"y": -3.32,
+"z": 2.449,
+"day": {
+"energy": 22.1,
+"color": [
+1.0,
+0.77,
+0.53
+]
+},
+"evening": {
+"energy": 39.0,
+"color": [
+1.0,
+0.77,
+0.53
+]
+}
+},
+{
+"name": "Table light.003",
+"type": "AREA",
+"x": 7.846,
+"y": -3.32,
+"z": 2.449,
+"day": {
+"energy": 22.1,
+"color": [
+1.0,
+0.77,
+0.53
+]
+},
+"evening": {
+"energy": 39.0,
+"color": [
+1.0,
+0.77,
+0.53
+]
+}
+},
+{
+"name": "Table light.004",
+"type": "AREA",
+"x": 10.156,
+"y": -3.32,
+"z": 2.449,
+"day": {
+"energy": 22.1,
+"color": [
+1.0,
+0.77,
+0.53
+]
+},
+"evening": {
+"energy": 39.0,
+"color": [
+1.0,
+0.77,
+0.53
+]
+}
+},
+{
+"name": "Covered tables",
+"type": "AREA",
+"x": 1.8,
+"y": -1.95,
+"z": 2.848,
+"day": {
+"energy": 40.8,
+"color": [
+1.0,
+0.82,
+0.59
+]
+},
+"evening": {
+"energy": 72.0,
+"color": [
+1.0,
+0.82,
+0.59
+]
+}
+},
+{
+"name": "Evening terrace",
+"type": "AREA",
+"x": 1.8,
+"y": -6.13,
+"z": 2.616,
+"day": {
+"energy": 55.25,
+"color": [
+1.0,
+0.82,
+0.63
+]
+},
+"evening": {
+"energy": 97.5,
+"color": [
+1.0,
+0.82,
+0.63
+]
+}
+},
+{
+"name": "Covered tables.001",
+"type": "AREA",
+"x": 5.95,
+"y": -1.95,
+"z": 2.848,
+"day": {
+"energy": 40.8,
+"color": [
+1.0,
+0.82,
+0.59
+]
+},
+"evening": {
+"energy": 72.0,
+"color": [
+1.0,
+0.82,
+0.59
+]
+}
+},
+{
+"name": "Evening terrace.001",
+"type": "AREA",
+"x": 5.95,
+"y": -6.13,
+"z": 2.616,
+"day": {
+"energy": 55.25,
+"color": [
+1.0,
+0.82,
+0.63
+]
+},
+"evening": {
+"energy": 97.5,
+"color": [
+1.0,
+0.82,
+0.63
+]
+}
+},
+{
+"name": "Covered tables.002",
+"type": "AREA",
+"x": 9.47,
+"y": -1.95,
+"z": 2.848,
+"day": {
+"energy": 40.8,
+"color": [
+1.0,
+0.82,
+0.59
+]
+},
+"evening": {
+"energy": 72.0,
+"color": [
+1.0,
+0.82,
+0.59
+]
+}
+},
+{
+"name": "Evening terrace.002",
+"type": "AREA",
+"x": 9.47,
+"y": -6.13,
+"z": 2.616,
+"day": {
+"energy": 55.25,
+"color": [
+1.0,
+0.82,
+0.63
+]
+},
+"evening": {
+"energy": 97.5,
+"color": [
+1.0,
+0.82,
+0.63
+]
+}
+},
+{
+"name": "Covered tables.003",
+"type": "AREA",
+"x": 12.09,
+"y": -1.95,
+"z": 2.848,
+"day": {
+"energy": 40.8,
+"color": [
+1.0,
+0.82,
+0.59
+]
+},
+"evening": {
+"energy": 72.0,
+"color": [
+1.0,
+0.82,
+0.59
+]
+}
+},
+{
+"name": "Evening terrace.003",
+"type": "AREA",
+"x": 12.09,
+"y": -6.13,
+"z": 2.616,
+"day": {
+"energy": 55.25,
+"color": [
+1.0,
+0.82,
+0.63
+]
+},
+"evening": {
+"energy": 97.5,
+"color": [
+1.0,
+0.82,
+0.63
+]
+}
+},
+{
+"name": "Shopfront fill",
+"type": "AREA",
+"x": 3.1,
+"y": -8.4,
+"z": 3.7,
+"day": {
+"energy": 159.5,
+"color": [
+1.0,
+0.884,
+0.733
+]
+},
+"evening": {
+"energy": 11.6,
+"color": [
+1.0,
+0.884,
+0.733
+]
+}
+},
+{
+"name": "Shopfront fill.001",
+"type": "AREA",
+"x": 8.855,
+"y": -8.4,
+"z": 3.7,
+"day": {
+"energy": 159.5,
+"color": [
+1.0,
+0.884,
+0.733
+]
+},
+"evening": {
+"energy": 11.6,
+"color": [
+1.0,
+0.884,
+0.733
+]
+}
+},
+{
+"name": "Shopfront fill.002",
+"type": "AREA",
+"x": 14.4,
+"y": -8.4,
+"z": 3.7,
+"day": {
+"energy": 159.5,
+"color": [
+1.0,
+0.884,
+0.733
+]
+},
+"evening": {
+"energy": 11.6,
+"color": [
+1.0,
+0.884,
+0.733
+]
+}
+},
+{
+"name": "Deck marker",
+"type": "AREA",
+"x": 0.86,
+"y": -2.41,
+"z": 0.781,
+"day": {
+"energy": 2.55,
+"color": [
+1.0,
+0.77,
+0.53
+]
+},
+"evening": {
+"energy": 4.5,
+"color": [
+1.0,
+0.77,
+0.53
+]
+}
+},
+{
+"name": "Deck marker.001",
+"type": "AREA",
+"x": 3.1,
+"y": -2.41,
+"z": 0.781,
+"day": {
+"energy": 2.55,
+"color": [
+1.0,
+0.77,
+0.53
+]
+},
+"evening": {
+"energy": 4.5,
+"color": [
+1.0,
+0.77,
+0.53
+]
+}
+},
+{
+"name": "Deck marker.002",
+"type": "AREA",
+"x": 7.42,
+"y": -2.41,
+"z": 0.781,
+"day": {
+"energy": 2.55,
+"color": [
+1.0,
+0.77,
+0.53
+]
+},
+"evening": {
+"energy": 4.5,
+"color": [
+1.0,
+0.77,
+0.53
+]
+}
+},
+{
+"name": "Deck marker.003",
+"type": "AREA",
+"x": 10.08,
+"y": -2.41,
+"z": 0.781,
+"day": {
+"energy": 2.55,
+"color": [
+1.0,
+0.77,
+0.53
+]
+},
+"evening": {
+"energy": 4.5,
+"color": [
+1.0,
+0.77,
+0.53
+]
+}
+},
+{
+"name": "Food task",
+"type": "AREA",
+"x": 6.066,
+"y": 5.115,
+"z": 1.586,
+"day": {
+"energy": 6.0,
+"color": [
+1.0,
+0.89,
+0.73
+]
+},
+"evening": {
+"energy": 6.0,
+"color": [
+1.0,
+0.89,
+0.73
+]
+}
+},
+{
+"name": "Food task.001",
+"type": "AREA",
+"x": 7.1,
+"y": 5.115,
+"z": 1.586,
+"day": {
+"energy": 6.0,
+"color": [
+1.0,
+0.89,
+0.73
+]
+},
+"evening": {
+"energy": 6.0,
+"color": [
+1.0,
+0.89,
+0.73
+]
+}
+},
+{
+"name": "Food task.002",
+"type": "AREA",
+"x": 8.13,
+"y": 5.115,
+"z": 1.586,
+"day": {
+"energy": 6.0,
+"color": [
+1.0,
+0.89,
+0.73
+]
+},
+"evening": {
+"energy": 6.0,
+"color": [
+1.0,
+0.89,
+0.73
+]
+}
+},
+{
+"name": "Ledge glow",
+"type": "AREA",
+"x": 7.1,
+"y": 4.57,
+"z": 0.78,
+"day": {
+"energy": 7.35,
+"color": [
+1.0,
+0.6,
+0.26
+]
+},
+"evening": {
+"energy": 10.36,
+"color": [
+1.0,
+0.6,
+0.26
+]
+}
+},
+{
+"name": "Print wash",
+"type": "AREA",
+"x": 0.9,
+"y": 0.18,
+"z": 2.13,
+"day": {
+"energy": 2.0,
+"color": [
+1.0,
+0.72,
+0.48
+]
+},
+"evening": {
+"energy": 2.0,
+"color": [
+1.0,
+0.72,
+0.48
+]
+}
+},
+{
+"name": "Print wash.001",
+"type": "AREA",
+"x": 4.755,
+"y": 0.18,
+"z": 2.13,
+"day": {
+"energy": 2.0,
+"color": [
+1.0,
+0.72,
+0.48
+]
+},
+"evening": {
+"energy": 2.0,
+"color": [
+1.0,
+0.72,
+0.48
+]
+}
+},
+{
+"name": "Entry fill",
+"type": "AREA",
+"x": 2.75,
+"y": 1.45,
+"z": 2.523,
+"day": {
+"energy": 27.0,
+"color": [
+1.0,
+0.848,
+0.684
+]
+},
+"evening": {
+"energy": 27.0,
+"color": [
+1.0,
+0.848,
+0.684
+]
+}
+}
+]
